@@ -92,7 +92,7 @@ section{padding:120px 0;scroll-margin-top:62px}
 .lay h3:before{content:"";width:0;height:14px;background:var(--llm);transition:width .3s,margin .3s}
 .lay.on h3:before{width:14px;margin-right:10px}
 .send{display:flex;gap:18px;align-items:center;margin-top:26px;flex-wrap:wrap}.send p{margin:0;color:var(--ink);font-weight:500}
-.thru{margin:44px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}.thru h3{font-size:1.12rem;font-weight:600;margin-bottom:6px}.thru p{margin:0;font-size:1rem}
+.thru{margin:44px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 44px}.thru h3{font-size:1.12rem;font-weight:600;margin-bottom:6px}.thru p{margin:0;font-size:1rem}
 
 /* projects index */
 .tools{display:flex;gap:14px 28px;align-items:center;flex-wrap:wrap;margin-bottom:22px}
@@ -230,7 +230,7 @@ form input:focus,form textarea:focus{border-color:var(--llm);outline:0}form .btn
   <div class="wrap"><div>
     <h1><span><b>Sathvik</b></span><span><b>Shetty</b></span></h1>
     <p class="role">AI engineer working on retrieval systems, agents, and LLM apps that get tested, not assumed to work.</p>
-    <div class="acts"><a class="btn fill" href="#projects">View projects</a><a class="btn" href="resume.pdf">Open resume</a></div>
+    <div class="acts"><a class="btn fill" href="#projects">View projects</a><a class="btn" href="resume.pdf" target="_blank" rel="noopener">Open resume</a></div>
   </div>
   <p class="key"><span class="open">Open to AI / LLM engineer roles</span><span><i class="dot" style="--c:var(--llm)"></i>LLM projects</span><span><i class="dot" style="--c:var(--ml)"></i>ML and data</span><span><i class="dot" style="--c:var(--app)"></i>Mobile apps</span><span>Drag to turn, click a project to open it</span></p></div>
   <canvas id="space" role="img" aria-label="A rotating 3D plot that links my projects to the tools they use. The same projects are listed in the Projects section."></canvas>
@@ -247,7 +247,7 @@ form input:focus,form textarea:focus{border-color:var(--llm);outline:0}form .btn
   <div class="head"><h2>Skills</h2><p>The tools I use, placed where they work in a real AI app. Send a question through to see the order.</p></div>
   <div class="stackx"><div class="iso" id="iso"></div>
     <div><div id="lays"></div><div class="send"><button class="btn fill" id="send">Send a question</button><p id="trace" role="status"></p></div></div></div>
-  <div class="thru"><div><h3>Testing, at every layer</h3><p>Small test sets, a simple baseline first, comparing one change at a time, and pytest for the plain rules.</p></div><div><h3>Machine learning basics</h3><p>Regression, trees, clustering, PCA and LDA. ANN, CNN, RNN and LSTM networks, and transformers.</p></div><div><h3>Also</h3><p>Java, data structures and algorithms, Git, and data analysis with charts.</p></div></div>
+  <div class="thru"><div><h3>Agentic AI</h3><p>LangGraph agents that choose the next step, stop to wait for a person, and save their progress.</p></div><div><h3>RAG</h3><p>Chunking, hybrid search, rank fusion and reranking, so answers come from real sources and cite them.</p></div><div><h3>LLMs</h3><p>Prompt engineering, structured output checked with Pydantic, fine-tuning, and GPT-2 written in PyTorch.</p></div><div><h3>LLM evaluation (evals)</h3><p>Labelled question sets, a baseline to compare with, Hit@3 and MRR for search, checks on the LLM judge, and pytest.</p></div><div><h3>Languages</h3><p>Python, SQL, TypeScript, JavaScript and Java.</p></div><div><h3>Also</h3><p>Data structures and algorithms, Git, and data analysis with charts.</p></div></div>
 </div></section>
 
 <section id="projects"><div class="wrap">
@@ -271,7 +271,7 @@ form input:focus,form textarea:focus{border-color:var(--llm);outline:0}form .btn
 
 <section id="contact" class="contact"><div class="wrap">
   <div><h2>Contact</h2><a class="mail" href="mailto:sathvikshetty189@gmail.com">sathvikshetty189@gmail.com</a>
-    <div class="acts"><a class="btn" href="https://github.com/Sathvik-Shetty-1569" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://www.linkedin.com/in/sathvik-sathish-shetty/" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="resume.pdf">Resume</a></div></div>
+    <div class="acts"><a class="btn" href="https://github.com/Sathvik-Shetty-1569" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://www.linkedin.com/in/sathvik-sathish-shetty/" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="resume.pdf" target="_blank" rel="noopener">Resume</a></div></div>
   <form id="form" action="https://api.web3forms.com/submit" method="POST">
     <input type="hidden" name="access_key" value="b820b2de-edc4-467c-bc46-4f39e65c613d"><input type="hidden" name="subject" value="New portfolio contact message">
     <input class="hp" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
